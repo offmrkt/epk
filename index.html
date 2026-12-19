@@ -44,7 +44,14 @@ h2{font-size:34px;line-height:1;margin:0 0 14px;letter-spacing:-.035em;font-weig
 .credit-grid{display:grid;grid-template-columns:1fr .9fr 1fr;gap:32px}
 .credit-heading{font-size:11px;letter-spacing:.19em;text-transform:uppercase;margin-bottom:10px}
 .credit-copy{font-size:14px;line-height:1.55;color:#e0e0e0}
-.flyer-strip{display:block;width:100%;height:auto;max-height:none;object-fit:contain;object-position:center;margin-top:26px;filter:none;image-rendering:auto}
+.flyer-gallery{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;margin-top:26px}
+.flyer-tile{aspect-ratio:0.84;background-image:url("event-flyers.jpg");background-repeat:no-repeat;background-size:300% 300%;background-color:#111}
+.flyer-tile:nth-child(1){background-position:0% 0%}
+.flyer-tile:nth-child(2){background-position:0% 50%}
+.flyer-tile:nth-child(3){background-position:50% 0%}
+.flyer-tile:nth-child(4){background-position:50% 50%}
+.flyer-tile:nth-child(5){background-position:100% 50%}
+.flyer-tile:nth-child(6){background-position:100% 0%}
 .music{padding-top:24px;padding-bottom:24px}
 .music-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
 .music-head .note{font-size:9px;letter-spacing:.18em;text-transform:uppercase}
@@ -79,7 +86,7 @@ nav a{font-size:9px;letter-spacing:.06em}
 .about-photo{height:240px}
 .credit-grid{grid-template-columns:1fr 1fr;gap:22px}
 .credit-grid .credit-block:last-child{grid-column:1/-1}
-.flyer-strip{max-height:none}
+.flyer-gallery{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
 .release-grid{grid-template-columns:1fr;gap:18px}
 .social-grid{grid-template-columns:1fr 1fr;gap:20px}
 .booking{align-items:flex-start}
@@ -135,7 +142,7 @@ h2{font-size:29px}
 <div class="credit-block"><div class="credit-heading">FESTIVALS / RADIO</div><div class="credit-copy">KROQ Radio Station Tent, Coachella<br>Day Trip Seattle Silent Disco<br>Miami Music Week<br>Power Tools with Richard Vission &amp; Bad Boy Bill<br>KXLU 88.9 FM — Guest DJ Mix</div></div>
 <div class="credit-block"><div class="credit-heading">SELECTED VENUES</div><div class="credit-copy">Academy LA · Avalon Hollywood<br>Exchange LA · Q Nightclub<br>Discopussy · VICE Seattle<br>Level 1 · Timbre Room<br>Over Under Miami · Supernova Seattle</div></div>
 </div>
-<img class="flyer-strip" src="event-flyers.jpg" alt="Original REYES event flyers">
+<div class="flyer-gallery" aria-label="Selected original REYES event flyers"><div class="flyer-tile" role="img" aria-label="Tchami at Level 1 flyer"></div><div class="flyer-tile" role="img" aria-label="Moonlvnding Presents flyer"></div><div class="flyer-tile" role="img" aria-label="Day Trip Seattle flyer"></div><div class="flyer-tile" role="img" aria-label="Body Language flyer"></div><div class="flyer-tile" role="img" aria-label="Distant Matter flyer"></div><div class="flyer-tile" role="img" aria-label="Malóne flyer"></div></div>
 </div></section>
 <section class="music" id="music"><div class="wrap">
 <div class="music-head"><h2>MUSIC</h2><div class="note">VERIFIED RELEASE</div></div>
