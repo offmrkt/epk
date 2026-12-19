@@ -1,118 +1,169 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080808">
-  <meta name="description" content="REYES — DJ, Producer and label owner. Electronic press kit, music, selected credits and booking contact.">
-  <title>REYES — DJ / Producer</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-  <style>
-    :root{--bg:#080808;--panel:#111;--ink:#f4f1ec;--muted:#a9a6a1;--line:#33312f;--orange:#ff5500;--serif:"Playfair Display",Georgia,serif;--sans:"DM Sans",Arial,sans-serif}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
-    a{color:inherit}img{display:block;max-width:100%}.wrap{width:min(1180px,calc(100% - 56px));margin:auto}
-    .topbar{position:absolute;z-index:5;top:0;left:0;width:100%;padding:26px 0;border-bottom:1px solid #ffffff20}
-    .nav{display:flex;justify-content:space-between;align-items:center;gap:24px}.wordmark{font:700 26px var(--serif);letter-spacing:.04em;text-decoration:none}
-    .navlinks{display:flex;gap:26px;align-items:center}.navlinks a{text-decoration:none;text-transform:uppercase;font-size:10px;letter-spacing:.16em;color:#e4e0da}.navlinks a:hover{color:#fff}
-    .hero{min-height:92vh;position:relative;display:flex;align-items:flex-end;overflow:hidden;background:#111}
-    .hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0009,#0001 70%),linear-gradient(0deg,#000c,transparent 65%),url("assets/hero-club.jpg") center 48%/cover no-repeat;filter:grayscale(100%)}
-    .hero-content{position:relative;padding:0 0 76px}.eyebrow{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);font-weight:700}
-    h1{font:700 clamp(72px,13vw,172px)/.9 var(--serif);letter-spacing:-.055em;margin:22px 0 18px}
-    .hero-sub{font-size:12px;letter-spacing:.22em;text-transform:uppercase}.scroll{margin-top:48px;font-size:9px;letter-spacing:.18em;color:#c7c2ba;text-transform:uppercase}
-    section{padding:112px 0;border-bottom:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:52px}
-    .section-no{font-size:10px;color:var(--muted);letter-spacing:.18em}.section-title{font:600 clamp(38px,6vw,68px)/1 var(--serif);letter-spacing:-.035em;margin:14px 0 0}
-    .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:8vw;align-items:center}.bio{font-size:clamp(16px,1.7vw,21px);line-height:1.85;color:#dedbd6;max-width:650px}.bio p{margin:0 0 24px}.portrait{width:100%;height:570px;object-fit:cover;border-radius:2px}
-    .credits-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}.credit-columns{display:grid;grid-template-columns:1fr 1fr;gap:36px 28px}.credit-group h3{font-size:11px;letter-spacing:.17em;margin:0 0 20px;color:#cfc9c1}.credit-group ul{list-style:none;margin:0;padding:0}.credit-group li{font:500 15px/1.8 var(--serif);color:#f0ece6}
-    .venues{grid-column:1/-1}.venues ul{columns:2;column-gap:34px}.venues li{break-inside:avoid;font:400 12px/1.9 var(--sans);color:#d5d0c9}
-    .flyers{width:100%;height:auto;border:1px solid #242424}.music-grid{display:grid;grid-template-columns:1fr 1fr;gap:34px}.music-label{font:600 28px var(--serif);margin:0 0 22px}.player{background:#111;padding:14px;border:1px solid #292725}.player iframe{display:block;width:100%;height:300px;border:0}.track-caption{font-size:11px;color:var(--muted);margin:13px 2px 2px;line-height:1.6}
-    .social-grid{display:grid;grid-template-columns:1fr .8fr 1fr;gap:24px;align-items:center}.social-card{background:#111;border:1px solid #252525;padding:12px}.social-card img{width:100%;object-fit:contain;max-height:410px}.social-label{font-size:9px;letter-spacing:.16em;color:var(--muted);margin:14px 2px 2px;text-transform:uppercase}
-    .booking{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.booking h2{font:600 clamp(38px,6vw,68px)/1.05 var(--serif);margin:12px 0 28px}.email{font-size:clamp(16px,2vw,22px);text-decoration:none;border-bottom:1px solid #eee;padding-bottom:7px}.links{display:flex;gap:28px;margin-top:48px}.links a{font-size:12px;letter-spacing:.15em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid #eee;padding-bottom:6px}.logo{width:100%;max-height:300px;object-fit:contain}
-    footer{padding:28px 0;color:#777;font-size:9px;letter-spacing:.16em;text-transform:uppercase;display:flex;justify-content:space-between}
-    @media(max-width:760px){.wrap{width:min(100% - 36px,600px)}.topbar{padding:18px 0}.navlinks{gap:12px}.navlinks a{font-size:8px;letter-spacing:.08em}.wordmark{font-size:21px}.hero{min-height:78vh}.hero-content{padding-bottom:52px}section{padding:78px 0}.section-head{margin-bottom:34px}.about-grid,.credits-grid,.booking{grid-template-columns:1fr;gap:32px}.portrait{height:440px}.credits-grid{gap:42px}.music-grid{grid-template-columns:1fr;gap:42px}.social-grid{grid-template-columns:1fr 1fr}.social-card:last-child{grid-column:1/-1;width:70%;margin:auto}.player iframe{height:260px}.venues ul{columns:2}.logo{max-height:220px}.links{margin-top:34px}footer{font-size:8px}}
-    @media(max-width:420px){.navlinks a:nth-child(2),.navlinks a:nth-child(3){display:none}.social-grid{grid-template-columns:1fr}.social-card:last-child{grid-column:auto;width:100%}.portrait{height:360px}}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#050505">
+<meta name="description" content="Official artist page for REYES, American DJ and electronic music producer, formerly known as ERIVERA REYES. Music, selected credits and booking.">
+<title>REYES | DJ / Producer</title>
+<link rel="canonical" href="https://reyes.offmrktfm.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="REYES | DJ / Producer">
+<meta property="og:description" content="Official artist page for REYES, formerly known as ERIVERA REYES.">
+<meta property="og:url" content="https://reyes.offmrktfm.com/">
+<meta property="og:image" content="https://raw.githubusercontent.com/offmrkt/epk/reyes-artist-landing-page/reyes-portrait.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"REYES","alternateName":"ERIVERA REYES","jobTitle":"DJ and Electronic Music Producer","url":"https://reyes.offmrktfm.com/","image":"https://raw.githubusercontent.com/offmrkt/epk/reyes-artist-landing-page/reyes-portrait.jpg","sameAs":["https://linktr.ee/reyesofc"]}
+</script>
+<style>
+:root{--black:#050505;--white:#f5f4f1;--muted:#bcbcbc;--line:#252525}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:82px}
+body{margin:0;background:var(--black);color:var(--white);font-family:Arial,Helvetica,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{width:min(1320px,calc(100% - 9.5vw));margin:0 auto}
+header{height:70px;border-bottom:1px solid #1b1b1b;display:flex;align-items:center;position:sticky;top:0;z-index:20;background:rgba(5,5,5,.96);backdrop-filter:blur(10px)}
+.nav{display:flex;align-items:center;justify-content:space-between}
+.brand img{width:126px;height:44px;object-fit:contain;object-position:left center}
+nav{display:flex;gap:34px;align-items:center}
+nav a{font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+nav a:hover{opacity:.65}
+.hero{height:300px;position:relative;display:flex;align-items:center;overflow:hidden;border-bottom:1px solid #111}
+.hero-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 42%;filter:grayscale(100%);opacity:.78}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#000 0%,rgba(0,0,0,.84) 28%,rgba(0,0,0,.18) 78%,rgba(0,0,0,.3))}
+.hero-copy{position:relative;z-index:1}
+.hero h1{font-size:clamp(64px,7vw,104px);line-height:.88;letter-spacing:-.075em;margin:0 0 16px;font-weight:800}
+.hero .sub{font-size:12px;letter-spacing:.2em;line-height:1.9;text-transform:uppercase}
+section{padding:26px 0;border-bottom:1px solid #141414}
+h2{font-size:34px;line-height:1;margin:0 0 14px;letter-spacing:-.035em;font-weight:750}
+.about{display:grid;grid-template-columns:1.05fr .95fr;gap:6vw;align-items:center;padding-top:26px;padding-bottom:24px}
+.about-copy p{font-size:16px;line-height:1.48;margin:0 0 10px;max-width:570px}
+.about-photo{width:100%;height:252px;object-fit:cover;object-position:center 35%;filter:grayscale(100%)}
+.credits{padding-top:22px;padding-bottom:26px}
+.credit-grid{display:grid;grid-template-columns:1fr .9fr 1fr;gap:32px}
+.credit-heading{font-size:11px;letter-spacing:.19em;text-transform:uppercase;margin-bottom:10px}
+.credit-copy{font-size:14px;line-height:1.55;color:#e0e0e0}
+.flyer-strip{width:100%;height:auto;max-height:190px;object-fit:cover;object-position:center;margin-top:26px}
+.music{padding-top:24px;padding-bottom:24px}
+.music-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
+.music-head .note{font-size:9px;letter-spacing:.18em;text-transform:uppercase}
+.release-grid{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+.release{display:grid;grid-template-columns:112px 1fr;gap:16px;align-items:center;min-width:0}
+.release img{width:112px;height:92px;object-fit:cover}
+.release-info{min-width:0}
+.release-title{font-size:12px;font-weight:700;margin-bottom:8px}
+.release-meta{font-size:10px;color:#bcbcbc;line-height:1.5}
+.wave-link{display:block;margin-top:10px;height:22px;background:repeating-linear-gradient(90deg,#777 0 1px,transparent 1px 3px);opacity:.55;mask-image:linear-gradient(0deg,transparent 0%,#000 18%,#000 82%,transparent 100%)}
+.social{padding-top:22px;padding-bottom:28px}
+.social-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+.social-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.social-item{display:flex;align-items:center;gap:13px;min-width:0}
+.social-icon{width:42px;height:42px;border:1px solid #ddd;border-radius:50%;display:grid;place-items:center;font-size:20px;font-weight:600;flex:none}
+.social-label{font-size:14px;line-height:1.35}
+.social-label small{display:block;font-size:11px;color:#bcbcbc}
+.booking{padding-top:26px;padding-bottom:38px;display:flex;justify-content:space-between;align-items:center;gap:28px}
+.booking p{font-size:15px;margin:0 0 10px}
+.booking .email{font-size:13px;letter-spacing:.13em;text-transform:uppercase}
+.footer-logo{width:190px;height:70px;object-fit:contain}
+footer{padding:14px 0 22px;color:#777;font-size:9px;letter-spacing:.17em;text-transform:uppercase;display:flex;justify-content:space-between}
+@media(max-width:760px){
+.wrap{width:calc(100% - 36px)}
+header{height:62px}
+.brand img{width:100px;height:38px}
+nav{gap:14px}
+nav a{font-size:9px;letter-spacing:.06em}
+.hero{height:270px}
+.hero h1{font-size:66px}
+.about{grid-template-columns:1fr;gap:18px}
+.about-photo{height:240px}
+.credit-grid{grid-template-columns:1fr 1fr;gap:22px}
+.credit-grid .credit-block:last-child{grid-column:1/-1}
+.flyer-strip{max-height:150px}
+.release-grid{grid-template-columns:1fr;gap:18px}
+.social-grid{grid-template-columns:1fr 1fr;gap:20px}
+.booking{align-items:flex-start}
+.footer-logo{width:130px}
+}
+@media(max-width:430px){
+.wrap{width:calc(100% - 28px)}
+nav{gap:9px}
+nav a{font-size:8px}
+.hero{height:245px}
+.hero h1{font-size:58px}
+.hero .sub{font-size:10px}
+h2{font-size:29px}
+.about-copy p{font-size:14px}
+.credit-grid{grid-template-columns:1fr 1fr;gap:18px}
+.credit-copy{font-size:12px}
+.social-grid{gap:16px 10px}
+.social-icon{width:34px;height:34px;font-size:17px}
+.social-label{font-size:12px}
+.booking{flex-direction:column}
+.footer-logo{display:none}
+}
+</style>
 </head>
 <body>
-  <header class="topbar"><div class="wrap nav">
-    <a class="wordmark" href="#top">REYES</a>
-    <nav class="navlinks" aria-label="Main navigation">
-      <a href="#about">About</a><a href="#credits">Credits</a><a href="#music">Music</a><a href="#socials">Socials</a><a href="#booking">Booking</a>
-    </nav>
-  </div></header>
-  <main id="top">
-    <div class="hero"><div class="wrap hero-content">
-      <div class="eyebrow">Electronic Press Kit</div>
-      <h1>REYES</h1>
-      <div class="hero-sub">DJ&nbsp; / &nbsp;Producer</div>
-      <div class="scroll">Scroll to explore&nbsp; ↓</div>
-    </div></div>
-
-    <section id="about"><div class="wrap">
-      <div class="section-head"><div><div class="section-no">01 / ARTIST PROFILE</div><h2 class="section-title">DJ / Producer</h2></div></div>
-      <div class="about-grid">
-        <div class="bio">
-          <p>REYES is a DJ, Producer, and label owner blending house, tech house, latin, and hip-hop influences.</p>
-          <p>With over a decade behind the decks, he brings together high energy grooves and underground club culture.</p>
-          <p>Beyond DJing, REYES creates events, develops artists, and produces music rooted in movement, culture, and authenticity.</p>
-        </div>
-        <img class="portrait" src="reyes-portrait.jpg" alt="REYES portrait">
-      </div>
-    </div></section>
-
-    <section id="credits"><div class="wrap">
-      <div class="section-head"><div><div class="section-no">02 / SELECTED CREDITS</div><h2 class="section-title">Support, festivals &amp; venues</h2></div></div>
-      <div class="credits-grid">
-        <div class="credit-columns">
-          <div class="credit-group"><h3>SUPPORT FOR</h3><ul>
-            <li>Tchami</li><li>Laidback Luke</li><li>Joyryde</li><li>Habstrakt</li><li>Malone</li><li>Laszewo</li><li>Jworra</li><li>Omnom</li>
-          </ul></div>
-          <div class="credit-group"><h3>FESTIVALS</h3><ul>
-            <li>Coachella</li><li>Boo Seattle</li><li>Day Trip Seattle</li><li>Miami Music Week</li>
-          </ul></div>
-          <div class="credit-group venues"><h3>VENUES</h3><ul>
-            <li>Gorge Amphitheater</li><li>Wamu Theater</li><li>Marquee Theater</li><li>Showbox Sodo</li><li>Mode Miami</li><li>DTLV Center</li><li>Hard Rock Live</li><li>House of Blues</li><li>Time Nightclub</li><li>Exchange LA</li><li>Academy LA</li><li>Avalon Nightclub</li><li>Discopussy</li><li>Q Nightclub</li><li>Vice Seattle</li><li>Area 15</li><li>Level 1</li>
-          </ul></div>
-        </div>
-        <img class="flyers" src="event-flyers.jpg" alt="Selected REYES event flyers and lineups">
-      </div>
-    </div></section>
-
-    <section id="music"><div class="wrap">
-      <div class="section-head"><div><div class="section-no">03 / LISTEN</div><h2 class="section-title">ORIGINALS / REMIXES</h2></div></div>
-      <div class="music-grid">
-        <div><h3 class="music-label">ORIGINALS</h3><div class="player">
-          <iframe title="Madonna — S&amp;S Sound House on SoundCloud" scrolling="no" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2108629950&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe>
-          <div class="track-caption">S&amp;S Sound House — Madonna</div>
-        </div></div>
-        <div><h3 class="music-label">REMIXES</h3><div class="player">
-          <iframe title="Nientiendo (Reyes Remix) on SoundCloud" scrolling="no" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2127441861&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe>
-          <div class="track-caption">Mau Moctezuma, RØZ &amp; Natt Calma — Nientiendo (Reyes Remix)</div>
-        </div></div>
-      </div>
-    </div></section>
-
-    <section id="socials"><div class="wrap">
-      <div class="section-head"><div><div class="section-no">04 / FOLLOW</div><h2 class="section-title">Socials</h2></div></div>
-      <div class="social-grid">
-        <div class="social-card"><img src="instagram.jpg" alt="Instagram profile preview"><div class="social-label">Instagram</div></div>
-        <div class="social-card"><img src="x-profile.jpg" alt="REYES profile on X"><div class="social-label">X / Twitter</div></div>
-        <div class="social-card"><img src="story.jpg" alt="REYES travel story"><div class="social-label">Video / Story</div></div>
-      </div>
-    </div></section>
-
-    <section id="booking"><div class="wrap booking">
-      <div><div class="section-no">05 / CONTACT</div><h2>US / WORLD<br>BOOKINGS</h2>
-        <a class="email" href="mailto:reyes@moonlvnding.com">reyes@moonlvnding.com</a>
-        <div class="links">
-          <a href="https://reyesgraphics.my.canva.site/ed-rivera" target="_blank" rel="noopener">Website</a>
-          <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
-        </div>
-      </div>
-      <img class="logo" src="reyes-logo.jpg" alt="REYES logo">
-    </div></section>
-  </main>
-  <footer class="wrap"><span>REYES / Electronic Press Kit</span><span>DJ / Producer</span></footer>
+<header><div class="wrap nav">
+<a class="brand" href="#top" aria-label="REYES home"><img src="reyes-logo.jpg" alt="REYES official logo"></a>
+<nav aria-label="Main navigation">
+<a href="#about">About</a><a href="#credits">Credits</a><a href="#music">Music</a><a href="#connect">Connect</a><a href="#booking">Booking</a>
+</nav>
+</div></header>
+<main id="top">
+<div class="hero">
+<img class="hero-image" src="hero-club.jpg" alt="REYES performing live">
+<div class="wrap hero-copy">
+<h1>REYES</h1>
+<div class="sub">DJ / Producer / Label Owner<br>House / Tech House / Latin</div>
+</div>
+</div>
+<section id="about"><div class="wrap about">
+<div class="about-copy">
+<h2>ABOUT</h2>
+<p>REYES is an American DJ, producer, and label owner blending house, tech house, Latin and hip-hop influences.</p>
+<p>With over a decade behind the decks, he brings together high-energy grooves and underground club culture.</p>
+<p>Formerly performing as ERIVERA REYES, his work spans club programming, event production and electronic music.</p>
+</div>
+<img class="about-photo" src="reyes-portrait.jpg" alt="REYES artist portrait">
+</div></section>
+<section class="credits" id="credits"><div class="wrap">
+<h2>CREDITS</h2>
+<div class="credit-grid">
+<div class="credit-block"><div class="credit-heading">ARTIST SUPPORT / LINEUPS</div><div class="credit-copy">Tchami · Laidback Luke · JOYRYDE<br>Habstrakt · D.O.D. · OMNOM<br>Malóne · Łaszewo · J. Worra</div></div>
+<div class="credit-block"><div class="credit-heading">FESTIVALS / RADIO</div><div class="credit-copy">KROQ Radio Station Tent, Coachella<br>Day Trip Seattle Silent Disco<br>Miami Music Week<br>Power Tools with Richard Vission &amp; Bad Boy Bill<br>KXLU 88.9 FM — Guest DJ Mix</div></div>
+<div class="credit-block"><div class="credit-heading">SELECTED VENUES</div><div class="credit-copy">Academy LA · Avalon Hollywood<br>Exchange LA · Q Nightclub<br>Discopussy · VICE Seattle<br>Level 1 · Timbre Room<br>Over Under Miami · Supernova Seattle</div></div>
+</div>
+<img class="flyer-strip" src="event-flyers.jpg" alt="Original REYES event flyers">
+</div></section>
+<section class="music" id="music"><div class="wrap">
+<div class="music-head"><h2>MUSIC</h2><div class="note">VERIFIED RELEASE</div></div>
+<div class="release-grid">
+<div class="release">
+<img src="original-artwork.jpg" alt="Original artwork for Madonna by REYES">
+<div class="release-info"><div class="release-title">REYES — Madonna (Original Mix)</div><div class="release-meta">S&amp;S Sound House · 2025<br>Original Mix / Extended Mix</div><a class="wave-link" href="https://www.beatport.com/track/madonna/20498907" target="_blank" rel="noopener" aria-label="Listen to Madonna on Beatport"></a></div>
+</div>
+<div class="release">
+<img src="remix-artwork.jpg" alt="Additional original REYES artwork">
+<div class="release-info"><div class="release-title">MORE FROM REYES</div><div class="release-meta">Explore official music and releases</div><a class="wave-link" href="https://linktr.ee/reyesofc" target="_blank" rel="noopener" aria-label="Explore REYES music links"></a></div>
+</div>
+</div>
+</div></section>
+<section class="social" id="connect"><div class="wrap">
+<div class="social-head"><h2>CONNECT</h2><div class="note">FOLLOW / LISTEN</div></div>
+<div class="social-grid">
+<a class="social-item" href="https://www.instagram.com/reyesofc/" target="_blank" rel="noopener"><span class="social-icon">◎</span><span class="social-label">Instagram<small>@reyesofc</small></span></a>
+<a class="social-item" href="https://soundcloud.com/reyesofc" target="_blank" rel="noopener"><span class="social-icon">☁</span><span class="social-label">SoundCloud<small>@reyesofc</small></span></a>
+<a class="social-item" href="https://linktr.ee/reyesofc" target="_blank" rel="noopener"><span class="social-icon">b</span><span class="social-label">Beatport<small>REYES</small></span></a>
+<a class="social-item" href="https://x.com/reyesofc" target="_blank" rel="noopener"><span class="social-icon">𝕏</span><span class="social-label">X<small>@reyesofc</small></span></a>
+</div>
+</div></section>
+<section id="booking"><div class="wrap booking">
+<div><h2>BOOKING</h2><p>For bookings, collaborations and professional inquiries.</p><a class="email" href="mailto:reyes@moonlvnding.com">REYES@MOONLVNDING.COM ↗</a></div>
+<img class="footer-logo" src="reyes-logo.jpg" alt="REYES">
+</div></section>
+</main>
+<footer class="wrap"><span>REYES</span><span>DJ / PRODUCER / LABEL OWNER</span></footer>
 </body>
 </html>
